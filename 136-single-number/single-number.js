@@ -4,7 +4,8 @@
  */
 var singleNumber = function(nums) {
     let xor = 0;
-    for(const num of nums){
+    for(let i =0;i<nums.length;i++){
+        const num = nums[i]
         xor = xor ^ num;
     }
 
